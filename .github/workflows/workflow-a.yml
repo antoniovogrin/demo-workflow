@@ -15,6 +15,6 @@ run-name: Workflow-a 🚀 | request_id=${{ inputs.request_id }}
 jobs:
   call-workflow-b:
     uses: ./.github/workflows/workflow-b.yml
-    with:
+    # with:
       # request_id: ${{ github.event.inputs.request_id }}
       # env: ${{ github.event.inputs.env }}
