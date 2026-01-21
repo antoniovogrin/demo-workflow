@@ -2,24 +2,26 @@ name: Workflow B
 
 on:
   workflow_call:
-    inputs:
-      env:
-        type: string
-        required: false
-        default: dev
-
-  push:
-    branches: [main]
-
   workflow_dispatch:
-    inputs:
-      env:
-        description: Environment
-        required: false
-        default: dev
+    # inputs:
+      # env:
+      #   type: string
+      #   required: false
+      #   default: dev
+
+  # push:
+  #   branches: [main]
+
+  # workflow_dispatch:
+    # inputs:
+      # env:
+      #   description: Environment
+      #   required: false
+      #   default: dev
 
 jobs:
   job-b:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Running Workflow B in env=${{ inputs.env || github.event.inputs.env }}"
+      - run: echo "Running Workflow B in 
+      # env=${{ inputs.env || github.event.inputs.env }}"

@@ -5,10 +5,10 @@ on:
     inputs:
       request_id:
         required: true
-      env:
-        description: Environment FROM B
-        required: false
-        default: dev
+      # env:
+      #   description: Environment FROM B
+      #   required: false
+      #   default: dev
 
 run-name: Workflow-a 🚀 | request_id=${{ inputs.request_id }} 
 
@@ -17,4 +17,4 @@ jobs:
     uses: ./.github/workflows/workflow-b.yml
     with:
       # request_id: ${{ github.event.inputs.request_id }}
-      env: ${{ github.event.inputs.env }}
+      # env: ${{ github.event.inputs.env }}
