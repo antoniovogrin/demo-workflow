@@ -23,5 +23,5 @@ jobs:
   job-b:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Running Workflow B in 
+      - run: echo "Running Workflow B in"
       # env=${{ inputs.env || github.event.inputs.env }}"
