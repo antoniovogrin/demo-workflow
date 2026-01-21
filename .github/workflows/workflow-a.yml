@@ -1,0 +1,20 @@
+name: Workflow A
+
+on:
+  workflow_dispatch:
+    inputs:
+      request_id:
+        required: true
+      env:
+        description: Environment FROM B
+        required: false
+        default: dev
+
+run-name: Workflow-a 🚀 | request_id=${{ inputs.request_id }} 
+
+jobs:
+  call-workflow-b:
+    uses: ./.github/workflows/workflow-b.yml
+    with:
+      request_id: ${{ github.event.inputs.request_id }}
+      env: ${{ github.event.inputs.env }}
