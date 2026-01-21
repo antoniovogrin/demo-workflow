@@ -16,5 +16,5 @@ jobs:
   call-workflow-b:
     uses: ./.github/workflows/workflow-b.yml
     with:
-      request_id: ${{ github.event.inputs.request_id }}
+      # request_id: ${{ github.event.inputs.request_id }}
       env: ${{ github.event.inputs.env }}
